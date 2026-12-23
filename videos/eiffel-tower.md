@@ -23,11 +23,40 @@ A one-minute story about a swindler who sells 7,000 tons of tower to a scrap dea
 
 ## What to look for
 
-**The characters stay the same.** Twelve pictures came from two different image tools. The reference images keep the round white faces, and each person keeps one outfit: purple suit, red jacket, yellow waistcoat.
+**The characters stay the same.** Twelve pictures came from two different image tools, and the people still look alike. The next section shows how.
 
 **Nothing is animated.** The characters are still pictures. The camera moves instead, and a fast voice and large captions carry the pace.
 
 **The end returns to the start.** The dealer who laughs loudest in the first scene sits in the front row in the last one.
+
+## How the prompts work
+
+The plan had 16 shots. The final video uses 12 pictures. Every prompt is built from the same four parts:
+
+1. **One style sheet**, repeated word for word: flat cartoon characters on a detailed 3D background, warm light, low camera.
+2. **One fixed description for each person**, with one colour each. Purple is the con man, mustard yellow is Poisson, red is the fat dealer. A viewer can tell them apart in a second.
+3. **The place and the camera.**
+4. **One clear action.**
+
+A reference picture with the three main characters came first, and was attached to every shot.
+
+### One example: shot 8, the whisper
+
+<img src="../assets/eiffel-whisper.webp" width="32%" alt="The finished picture of shot 8, with a caption added later" />
+
+The parts that are new in this shot, after the style sheet and the character descriptions:
+
+```text
+Setting and camera: Tight two-shot under the tower's iron legs, the carriage
+blurred in the background.
+
+Action: Poisson narrows his eyes and looks suspiciously towards the camera.
+The fat dealer leans down to Poisson's ear, cups a hand around his mouth and
+points with his thumb back at the shabby horse carriage behind them, which has
+a cracked wheel.
+```
+
+The other prompts are not public. I am happy to walk through them in an interview.
 
 ## Script
 

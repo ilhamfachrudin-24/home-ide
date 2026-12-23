@@ -32,7 +32,7 @@ I run this channel on my own, with AI tools. It has 1.3K followers and 12.6K lik
 
 | Path | What it holds |
 | --- | --- |
-| [`videos/eiffel-tower.md`](videos/eiffel-tower.md) | One video from idea to final cut, with the full script in Indonesian and English |
+| [`videos/eiffel-tower.md`](videos/eiffel-tower.md) | One video from idea to final cut, with a sample prompt and the full script in Indonesian and English |
 | `assets/` | Frames from the videos |
 
 ---
